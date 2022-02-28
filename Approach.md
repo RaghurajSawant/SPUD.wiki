@@ -22,4 +22,6 @@ Given the context of the scenario, think of yourself as a super-hero whose job i
 	- Product
 	- Finance
 	- Marketing
+
+
 Depending on the field and domain your friends and allies can vary. So feel free to make as many friends and allies as you may want, but be sure choose the one's you can trust in any situation.
